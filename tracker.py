@@ -1,5 +1,5 @@
 # Laboratory 6 - Installment 7: remembers and never crashes
-# Author: Rovieck Anthony Ramos 
+# Author: Rovieck Anthony Ramos
 
 def print_banner():
     """Display the program banner."""
@@ -35,7 +35,7 @@ def size_message(amount):
     if amount > 200:
         return "Huge expense - are you sure?"
     elif amount > 100:
-        return "Big expense." 
+        return "Big expense."
     elif amount > 50:
         return "Moderate expense."
     else:
